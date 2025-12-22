@@ -1,7 +1,7 @@
 export default {
   global: {
     numeroUnidad: '3',
-    tituloUnidad: 'Bioética y sostenibilidad en el desarrollo económico global',
+    tituloUnidad: 'Medición y evaluación del impacto en salud laboral y mental',
   },
   menuPrincipal: {
     menu: [
@@ -15,20 +15,27 @@ export default {
         nombreRuta: 'tema1',
         icono: 'far fa-file-alt',
         numero: '1',
-        titulo: 'Título tema',
+        titulo:
+          'Indicadores de Desempeño en Programas de Salud Mental y Medicina del Trabajo',
         desarrolloContenidos: true,
         subMenu: [
           {
             icono: 'far fa-file-alt',
             numero: '1.1',
-            titulo: 'Subtítulo tema',
+            titulo: 'Productividad',
             hash: 't_1_1',
           },
           {
             icono: 'far fa-file-alt',
             numero: '1.2',
-            titulo: 'Subtítulo tema',
+            titulo: 'Absentismo',
             hash: 't_1_2',
+          },
+          {
+            icono: 'far fa-file-alt',
+            numero: '1.3',
+            titulo: 'Satisfacción laboral',
+            hash: 't_1_3',
           },
         ],
       },
@@ -36,25 +43,25 @@ export default {
         nombreRuta: 'tema2',
         icono: 'far fa-file-alt',
         numero: '2',
-        titulo: 'Título tema',
+        titulo: 'Herramientas de evaluación',
         desarrolloContenidos: true,
         subMenu: [
           {
             icono: 'far fa-file-alt',
             numero: '2.1',
-            titulo: 'Subtítulo tema',
+            titulo: 'Cuestionarios estandarizados',
             hash: 't_2_1',
           },
           {
             icono: 'far fa-file-alt',
             numero: '2.2',
-            titulo: 'Subtítulo tema',
+            titulo: 'KPI de Salud',
             hash: 't_2_2',
           },
           {
             icono: 'far fa-file-alt',
             numero: '2.3',
-            titulo: 'Subtítulo tema',
+            titulo: 'Balanced Scorecard en SST',
             hash: 't_2_3',
           },
         ],
@@ -63,20 +70,35 @@ export default {
         nombreRuta: 'tema3',
         icono: 'far fa-file-alt',
         numero: '3',
-        titulo: 'Título tema',
+        titulo: 'Diseño de programas de medicina preventiva',
         desarrolloContenidos: true,
         subMenu: [
           {
             icono: 'far fa-file-alt',
             numero: '3.1',
-            titulo: 'Subtítulo tema',
+            titulo:
+              'La importancia del análisis de resultados en salud laboral y mental',
             hash: 't_3_1',
           },
           {
             icono: 'far fa-file-alt',
             numero: '3.2',
-            titulo: 'Subtítulo tema',
+            titulo:
+              'Retroalimentación a la dirección: decisión basada en evidencia',
             hash: 't_3_2',
+          },
+          {
+            icono: 'far fa-file-alt',
+            numero: '3.3',
+            titulo: 'Ajustes a programas y políticas existentes',
+            hash: 't_3_3',
+          },
+          {
+            icono: 'far fa-file-alt',
+            numero: '3.4',
+            titulo:
+              'Comunicación de resultados a los trabajadores: transparencia y participación',
+            hash: 't_3_4',
           },
         ],
       },
@@ -118,26 +140,143 @@ export default {
   referencias: [
     {
       referencia:
-        'Ardaraz, M. (2002). Teoría de las tres dimensiones de desarrollo sostenible: . Ecosistemas, 11(2)',
+        'Eurofound. (2021). <em>European Working Conditions Survey</em>. European Foundation for the Improvement of Living and Working Conditions.',
       link:
-        'https://www.revistaecosistemas.net/index.php/ecosistemas/article/view/614',
+        'https://www.eurofound.europa.eu/surveys/european-working-conditions-surveys',
     },
     {
       referencia:
-        'Beltrán, D. J. (2002). La estrategia de desarrollo sostenible de la Unión Europea en el contexto global: de Río a Johannesburgo. ICE. Revista de Economía, (800).',
+        'Eurofound. (s.f.). <em>Sitio web oficial</em>. European Foundation for the Improvement of Living and Working Conditions.',
+      link: 'https://www.eurofound.europa.eu/',
+    },
+    {
+      referencia:
+        'Gil-Monte, P. R. (2016). <em>Riesgos psicosociales y bienestar laboral: Evaluación e intervención</em>. Pirámide.',
       link: '',
+    },
+    {
+      referencia:
+        'Ministerio del Trabajo de Colombia. (2022). <em>Resolución 2764 de 2022: Por la cual se adopta la Batería de instrumentos para la evaluación de factores de riesgo psicosocial y guías técnicas correspondientes</em>. Diario Oficial No. 51.182.',
+      link: '',
+    },
+    {
+      referencia:
+        'Diener, E. (1984). <em>Subjective well-being</em>. Psychological Bulletin, 95(3), 542–575.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio del Trabajo de Colombia. (2022). <em>Resolución 2764 de 2022: Batería de Instrumentos y Guía Técnica General para factores psicosociales</em>. Diario Oficial 52 106.',
+      link: '',
+    },
+    {
+      referencia:
+        'Congreso de Colombia. (2022). <em>Ley 2191 de 2022: Por medio de la cual se regula la desconexión laboral</em>. Diario Oficial 51 899.',
+      link: '',
+    },
+    {
+      referencia:
+        'Gil-Monte, P. R. (2005). <em>El síndrome de quemarse por el trabajo (<em>burnout</em>): Una enfermedad laboral en la sociedad del bienestar</em>. Pirámide.',
+      link: '',
+    },
+    {
+      referencia:
+        'Organización Mundial de la Salud. (2022). <em>Mental health in the workplace: return on investment</em>. OMS.',
+      link:
+        'https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work',
+    },
+    {
+      referencia:
+        'Organización Mundial de la Salud. (s.f.). <em>Sitio web oficial</em>. OMS.',
+      link: 'https://www.who.int',
+    },
+    {
+      referencia:
+        'Guerrero-Figueroa, G., Otero, S., & Guerrero, M. (2024). <em>Salario emocional y sus efectos en la productividad laboral: un análisis desde el bienestar emocional y psicológico</em>. Revista Saber, Ciencia y Libertad, 19(2), 378–393.',
+      link: 'https://doi.org/10.18041/2382-3240/saber.2024v19n2.12288',
+    },
+    {
+      referencia:
+        'Gallego, S., & Gamboa Ramírez, M. A. (2021). <em>Estrategias de reintegro laboral luego de ausencias por problemas de salud mental en trabajadores: una revisión sistemática 2009–2019</em>. Avances en Psicología Latinoamericana, 39(2), 1–17.',
+      link:
+        'http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S1794-47242021000200206',
     },
   ],
   glosario: [
     {
-      termino: 'Bioética',
+      termino: 'Acoso laboral',
       significado:
-        'disciplina que estudia las implicaciones éticas, sociales y legales de los avances biológicos y médicos, buscando garantizar que las decisiones en estos campos respeten la dignidad humana, los derechos fundamentales y la justicia social.',
+        'Conducta persistente de hostigamiento que genera intimidación y afecta la salud mental del trabajador.',
     },
     {
-      termino: '<em>Design Thinking</em>',
+      termino: 'Ansiedad',
       significado:
-        'método de diseño centrado en el usuario que se basa en la comprensión de las necesidades y expectativas de los clientes, para crear soluciones innovadoras y efectivas.',
+        'Estado emocional caracterizado por sentimientos de tensión, preocupación y cambios fisiológicos.',
+    },
+    {
+      termino: 'Autocuidado',
+      significado:
+        'Conjunto de acciones personales orientadas a preservar el bienestar físico, mental y social.',
+    },
+    {
+      termino: 'Bienestar laboral',
+      significado:
+        'Estado de satisfacción y equilibrio entre las exigencias del trabajo y las capacidades personales.',
+    },
+    {
+      termino: '<em>Burnout</em>',
+      significado:
+        'Síndrome de desgaste profesional causado por estrés crónico, caracterizado por agotamiento y desmotivación.',
+    },
+    {
+      termino: 'Carga mental',
+      significado:
+        'Esfuerzo cognitivo requerido para desempeñar tareas laborales complejas o con alta demanda de atención.',
+    },
+    {
+      termino: 'Clima organizacional',
+      significado:
+        'Percepción colectiva del ambiente de trabajo, influida por relaciones, normas y estilos de liderazgo.',
+    },
+    {
+      termino: 'Despersonalización',
+      significado:
+        'Actitud fría y distante hacia el trabajo o las personas, típica del síndrome de <em>burnout</em>.',
+    },
+    {
+      termino: 'Estrés laboral',
+      significado:
+        'Respuesta emocional y física ante demandas laborales que exceden los recursos personales del trabajador.',
+    },
+    {
+      termino: 'Evaluación psicosocial',
+      significado:
+        'Proceso para identificar factores de riesgo en el entorno laboral que afectan la salud mental.',
+    },
+    {
+      termino: 'Factores psicosociales',
+      significado:
+        'Condiciones del entorno laboral que influyen en el bienestar emocional y mental del trabajador.',
+    },
+    {
+      termino: '<em>Mindfulness</em>',
+      significado:
+        'Práctica de atención plena enfocada en el presente para reducir el estrés y mejorar el bienestar.',
+    },
+    {
+      termino: 'Resiliencia organizacional',
+      significado:
+        'Capacidad de una organización para adaptarse, resistir y recuperarse frente a la adversidad.',
+    },
+    {
+      termino: 'Salud mental',
+      significado:
+        'Estado de bienestar en el cual el individuo desarrolla sus capacidades y afronta el estrés normal.',
+    },
+    {
+      termino: 'Síndrome de <em>burnout</em>',
+      significado:
+        'Trastorno ocupacional asociado al estrés crónico que deteriora la motivación y la productividad.',
     },
   ],
 }
